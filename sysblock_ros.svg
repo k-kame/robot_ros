@@ -1,0 +1,1726 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="297mm"
+   height="210mm"
+   viewBox="0 0 297 210"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.1 r15371"
+   sodipodi:docname="sysblock_ros.svg">
+  <defs
+     id="defs2">
+    <marker
+       inkscape:stockid="Arrow2Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow2Lend"
+       style="overflow:visible;"
+       inkscape:isstock="true">
+      <path
+         id="path7374"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round;stroke:#000000;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M 8.7185878,4.0337352 L -2.2072895,0.016013256 L 8.7185884,-4.0017078 C 6.9730900,-1.6296469 6.9831476,1.6157441 8.7185878,4.0337352 z "
+         transform="scale(1.1) rotate(180) translate(1,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker8773"
+       style="overflow:visible;"
+       inkscape:isstock="true">
+      <path
+         id="path8771"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Mend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Mend"
+       style="overflow:visible;"
+       inkscape:isstock="true">
+      <path
+         id="path7362"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.4) rotate(180) translate(10,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleOutL"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="TriangleOutL"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path7495"
+         d="M 5.77,0.0 L -2.88,5.0 L -2.88,-5.0 L 5.77,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Lend"
+       style="overflow:visible;"
+       inkscape:isstock="true">
+      <path
+         id="path7356"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow2Mend"
+       style="overflow:visible;">
+      <path
+         id="path4026"
+         style="fill-rule:evenodd;stroke-width:0.62500000;stroke-linejoin:round;"
+         d="M 8.7185878,4.0337352 L -2.2072895,0.016013256 L 8.7185884,-4.0017078 C 6.9730900,-1.6296469 6.9831476,1.6157441 8.7185878,4.0337352 z "
+         transform="scale(0.6) rotate(180) translate(0,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-3"
+       style="overflow:visible">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4026-1"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6,-0.6)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-33"
+       style="overflow:visible">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4026-4"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6,-0.6)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-1"
+       style="overflow:visible">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4026-3"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6,-0.6)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-7"
+       style="overflow:visible">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4026-42"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6,-0.6)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-19"
+       style="overflow:visible">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4026-8"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6,-0.6)" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="4.0000002"
+     inkscape:cx="1266.3209"
+     inkscape:cy="632.99195"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:window-width="3840"
+     inkscape:window-height="2080"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     showguides="true"
+     inkscape:snap-text-baseline="true"
+     units="mm">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4485"
+       units="mm"
+       empspacing="5"
+       visible="true"
+       enabled="true"
+       snapvisiblegridlinesonly="true"
+       color="#7e00ff"
+       opacity="0.1254902"
+       dotted="false" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="レイヤー 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-87)">
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487"
+       width="26"
+       height="12"
+       x="5.0000019"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:tb-rl;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="38"
+       y="86"
+       id="text4491"><tspan
+         sodipodi:role="line"
+         id="tspan4489"
+         x="86"
+         y="38"
+         style="font-size:4.23333311px;line-height:1.25;stroke-width:0.26458332"> </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:tb-rl;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="33"
+       y="84"
+       id="text4499"><tspan
+         sodipodi:role="line"
+         id="tspan4497"
+         x="84"
+         y="33"
+         style="font-size:4.23333311px;line-height:1.25;stroke-width:0.26458332"> </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="111"
+       y="141"
+       id="text4503"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="111"
+         y="141"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52777767px;line-height:1.25;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;writing-mode:lr-tb;text-anchor:start"
+         id="tspan4505">ECU: OpenCR</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:tb-rl;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="45"
+       y="87"
+       id="text4509"><tspan
+         sodipodi:role="line"
+         id="tspan4507"
+         x="87"
+         y="45"
+         style="font-size:4.23333311px;line-height:1.25;stroke-width:0.26458332"> </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="12.000002"
+       y="121.99998"
+       id="text4521"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519"
+         x="12.000002"
+         y="121.99998"
+         style="font-size:4.23333311px;line-height:1.25">LiDAR</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="208"
+       y="119"
+       id="text4525"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4523"
+         x="208"
+         y="119"
+         style="font-size:4.23333311px;line-height:1.25">millimeter</tspan><tspan
+         sodipodi:role="line"
+         x="208"
+         y="124.59626"
+         id="tspan4567"
+         style="font-size:4.23333311px;line-height:1.25">-wave radar </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="68"
+       y="119.00002"
+       id="text4529"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4527"
+         x="68"
+         y="119.00002"
+         style="font-size:4.23333311px;line-height:1.25">GNSS</tspan><tspan
+         sodipodi:role="line"
+         x="68"
+         y="124.59628"
+         id="tspan4571"
+         style="font-size:4.23333311px;line-height:1.25">(USB)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="181"
+       y="121"
+       id="text4533"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4531"
+         x="181"
+         y="121"
+         style="font-size:4.23333311px;line-height:1.25">RC receiver</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="183"
+       y="102"
+       id="text4553"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4551"
+         x="183"
+         y="102"
+         style="font-size:4.23333311px;line-height:1.25">RC propo</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="99"
+       y="182"
+       id="text4557"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="99"
+         y="182"
+         id="tspan4667"
+         style="font-size:4.23333311px;line-height:1.25">Battery</tspan><tspan
+         sodipodi:role="line"
+         x="99"
+         y="187.59625"
+         id="tspan4106"
+         style="font-size:4.23333311px;line-height:1.25">(12V)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="156"
+       y="119"
+       id="text4561"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4559"
+         x="156"
+         y="119"
+         style="font-size:4.23333311px;line-height:1.25">direction</tspan><tspan
+         sodipodi:role="line"
+         x="156"
+         y="124.59626"
+         id="tspan4569"
+         style="font-size:4.23333311px;line-height:1.25">sensor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="141"
+       y="184"
+       id="text4565"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4563"
+         x="141"
+         y="184"
+         style="font-size:4.23333311px;line-height:1.25">DC Motor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="132"
+       y="122"
+       id="text4575"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4573"
+         x="132"
+         y="122"
+         style="font-size:4.23333311px;line-height:1.25">IMU</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-0"
+       width="26.000006"
+       height="12"
+       x="207"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-4"
+       width="26.000004"
+       height="12"
+       x="123"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-4-6"
+       width="26.000004"
+       height="12"
+       x="151"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-4-6-2"
+       width="26.000002"
+       height="12"
+       x="61"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-4-6-2-1"
+       width="26.000004"
+       height="12"
+       x="179"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-9"
+       width="26.000004"
+       height="12"
+       x="179"
+       y="93.999977"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-9-1"
+       width="27.000002"
+       height="12"
+       x="95"
+       y="177"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.34649637;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-4-6-2-1-9-1-4"
+       width="82"
+       height="12"
+       x="5.0000019"
+       y="134"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0"
+       width="27.000002"
+       height="12"
+       x="137"
+       y="160"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-0"
+       width="27.000002"
+       height="12"
+       x="137"
+       y="177"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="146"
+       y="167"
+       id="text4513-5"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4511-5"
+         x="146"
+         y="167"
+         style="font-size:4.23333311px;line-height:1.25">ESC</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="39"
+       y="122"
+       id="text4521-8"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-5"
+         x="39"
+         y="122"
+         style="font-size:4.23333311px;line-height:1.25">Camera</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-0-2"
+       width="26.000002"
+       height="12"
+       x="33"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277779;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-4-6-2-1-9-1-4-1"
+       width="250"
+       height="12"
+       x="95"
+       y="134"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="18"
+       y="141"
+       id="text4503-7"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="18"
+         y="141"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52777767px;line-height:1.25;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;writing-mode:lr-tb;text-anchor:start"
+         id="tspan4505-4">CPU: JETSON TX2/RasberryPi</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="241"
+       y="121"
+       id="text4525-1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="241"
+         y="121"
+         id="tspan4567-4"
+         style="font-size:4.23333311px;line-height:1.25">xbee 3 </tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-0-0"
+       width="26.000006"
+       height="12"
+       x="235"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="321"
+       y="121"
+       id="text4525-1-9"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="321"
+         y="121"
+         id="tspan4478"
+         style="font-size:4.23333311px;line-height:1.25">indicator*4 </tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-0-0-8"
+       width="26.000008"
+       height="12"
+       x="319"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="272"
+       y="121"
+       id="text4525-1-9-8"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="272"
+         y="121"
+         id="tspan4567-4-4-2"
+         style="font-size:4.23333311px;line-height:1.25">LCD</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-0-0-8-4"
+       width="26.000006"
+       height="12"
+       x="263"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="296"
+       y="121"
+       id="text4525-1-9-5"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="296"
+         y="121"
+         id="tspan4567-4-4-5"
+         style="font-size:4.23333311px;line-height:1.25">push SW</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-0-0-8-1"
+       width="26.000008"
+       height="12"
+       x="291"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="170"
+       y="184"
+       id="text4565-1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4563-7"
+         x="170"
+         y="184"
+         style="font-size:4.23333311px;line-height:1.25">DC Motor</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-0-4"
+       width="27.000002"
+       height="12"
+       x="166"
+       y="177"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="102"
+       y="119.00002"
+       id="text4529-0"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4527-9"
+         x="102"
+         y="119.00002"
+         style="font-size:4.23333311px;line-height:1.25">GNSS</tspan><tspan
+         sodipodi:role="line"
+         x="102"
+         y="124.59628"
+         id="tspan4571-4"
+         style="font-size:4.23333311px;line-height:1.25">(serial)</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect4487-4-6-2-8"
+       width="26.000002"
+       height="12"
+       x="95"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 18.000003,126 0,8"
+       id="path3876"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 46.000003,126 0,8"
+       id="path3876-8"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 74.000004,126 0,8"
+       id="path3876-8-2"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 108,126 0,8"
+       id="path3876-8-2-4"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 136,126 0,8"
+       id="path3876-8-2-4-5"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 164,126 0,8"
+       id="path3876-8-2-4-5-5"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 192,126 0,8"
+       id="path3876-8-2-4-5-5-1"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 220,126 0,8"
+       id="path3876-8-2-4-5-5-1-7"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 248.00001,126 0,8"
+       id="path3876-8-2-4-5-5-1-7-1"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 276.00001,126 0,8"
+       id="path3876-8-2-4-5-5-1-7-1-1"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 304.00001,126 0,8"
+       id="path3876-8-2-4-5-5-1-7-1-1-5"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 332.00001,126 0,8"
+       id="path3876-8-2-4-5-5-1-7-1-1-5-2"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222223;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:0.56444446,0.28222223;stroke-dashoffset:0"
+       d="m 192,106 0,8"
+       id="path3876-8-2-4-5-5-1-76"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 308.26772,187.79527 28.34645,0"
+       id="path4094"
+       inkscape:connector-curvature="0"
+       transform="matrix(0.28222223,0,0,0.28222223,0,86.999999)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.37334493px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 150,160 V 146"
+       id="path4096"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 150,172 v 5"
+       id="path4100"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:0.28222222;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="M 108,177 V 146"
+       id="path4104"
+       inkscape:connector-curvature="0" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1"
+       width="27.000002"
+       height="12"
+       x="166"
+       y="160"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="175"
+       y="167"
+       id="text4513-5-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4511-5-2"
+         x="175"
+         y="167"
+         style="font-size:4.23333311px;line-height:1.25">ESC</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.37334493px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 178,160 V 146"
+       id="path4096-3"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 178,172 v 5"
+       id="path4100-2"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:0.28222222;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend);stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 200,160 v -4 h -42 v 4"
+       id="path4138"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-width:0.28200001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 172,156 v 4"
+       id="path4140"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="47"
+       y="131"
+       id="text4521-2-6"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8"
+         x="47"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">USB</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="75"
+       y="131"
+       id="text4521-2-6-5"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7"
+         x="75"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">USB</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="89"
+       y="139"
+       id="text4521-2-6-5-6"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1"
+         x="89"
+         y="139"
+         style="font-size:2.25777793px;line-height:1.25">USB</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="109"
+       y="131"
+       id="text4521-2-6-5-6-8"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9"
+         x="109"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">serial(3.3v)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="137"
+       y="131"
+       id="text4521-2-6-5-6-8-2"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="57.438077"
+       inkscape:transform-center-y="25.25076"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7"
+         x="137"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">I2C(3.3v)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="165"
+       y="131"
+       id="text4521-2-6-5-6-8-2-9"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="16.210302"
+       inkscape:transform-center-y="7.1263293"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-5"
+         x="165"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">I2C(3.3v)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="221"
+       y="129"
+       id="text4521-2-6-5-6-8-2-9-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="4.5749071"
+       inkscape:transform-center-y="2.0112121"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-5-3"
+         x="221"
+         y="129"
+         style="font-size:2.25777793px;line-height:1.25">3.3V TTL-level</tspan><tspan
+         sodipodi:role="line"
+         x="221"
+         y="134.11201"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4512">asyncronous serial</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="249"
+       y="131"
+       id="text4521-2-6-5-6-8-2-9-1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="4.5749071"
+       inkscape:transform-center-y="2.0112121"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-5-2"
+         x="249"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">I2C(3.3v)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="277"
+       y="131"
+       id="text4521-2-6-5-6-8-2-9-1-3"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="1.2911401"
+       inkscape:transform-center-y="0.56761234"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-5-2-3"
+         x="277"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">I2C(3.3v)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="305"
+       y="131"
+       id="text4521-2-6-5-6-8-2-9-1-3-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="0.36438803"
+       inkscape:transform-center-y="0.1601964"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-5-2-3-1"
+         x="305"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">digital*3(5v)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="333"
+       y="131"
+       id="text4521-2-6-5-6-8-2-9-1-3-4-1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="0.10283755"
+       inkscape:transform-center-y="0.0452146"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-5-2-3-1-3"
+         x="333"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">digital*2(5v)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="151"
+       y="155"
+       id="text4521-2-6-5-6-8-8"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-74"
+         x="151"
+         y="155"
+         style="font-size:2.25777793px;line-height:1.25">PWM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="179"
+       y="155"
+       id="text4521-2-6-5-6-8-8-2"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-74-7"
+         x="179"
+         y="155"
+         style="font-size:2.25777793px;line-height:1.25">PWM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="109"
+       y="149"
+       id="text4521-2-6-5-6-8-8-2-7"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="109"
+         y="149"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4482">OpenCR converges voltage</tspan><tspan
+         sodipodi:role="line"
+         x="109"
+         y="154.11201"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan6325">from 12 v to 5 and 3.3 v,</tspan><tspan
+         sodipodi:role="line"
+         x="109"
+         y="159.22403"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4805">and supply power</tspan><tspan
+         sodipodi:role="line"
+         x="109"
+         y="164.33604"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan6327"> to peripheral devices.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="193"
+       y="131"
+       id="text4521-2-6-5-6-8-2-9-3"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="4.5749071"
+       inkscape:transform-center-y="2.0112121"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-5-1"
+         x="193"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25">digital*8 / s.bus(5V)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="123"
+       y="111"
+       id="text4521-2-6-5-6-8-2-98"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"
+       inkscape:transform-center-x="16.210301"
+       inkscape:transform-center-y="7.1263145"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-7-6"
+         x="123"
+         y="111"
+         style="font-size:2.25777793px;line-height:1.25">OpenCR on board(six-digree)</tspan><tspan
+         sodipodi:role="line"
+         x="123"
+         y="116.11201"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4506" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="111"
+       y="264"
+       id="text4503-1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="111"
+         y="264"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52777767px;line-height:1.25;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;writing-mode:lr-tb;text-anchor:start"
+         id="tspan4505-7">ECU: Arduino Mega 2560</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="164"
+       y="282"
+       id="text4557-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="164"
+         y="282"
+         id="tspan4667-0"
+         style="font-size:4.23333311px;line-height:1.25">Battery</tspan><tspan
+         sodipodi:role="line"
+         x="164"
+         y="287.59625"
+         id="tspan4106-9"
+         style="font-size:4.23333311px;line-height:1.25">(7.2/6.6V)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="99"
+       y="301"
+       id="text4565-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4563-8"
+         x="99"
+         y="301"
+         style="font-size:4.23333311px;line-height:1.25">DC Motor</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-9-1-8"
+       width="27.000002"
+       height="12"
+       x="159"
+       y="277.00003"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-2"
+       width="27.000002"
+       height="12"
+       x="95"
+       y="277.00003"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-0-45"
+       width="27.000002"
+       height="12"
+       x="95"
+       y="294"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="104"
+       y="284"
+       id="text4513-5-5"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4511-5-1"
+         x="104"
+         y="284"
+         style="font-size:4.23333311px;line-height:1.25">ESC</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-9-1-4-1-7"
+       width="249.99998"
+       height="12"
+       x="95"
+       y="257"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="128"
+       y="301"
+       id="text4565-1-1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4563-7-1"
+         x="128"
+         y="301"
+         style="font-size:4.23333311px;line-height:1.25">DC Motor</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-0-4-5"
+       width="27.000002"
+       height="12"
+       x="124"
+       y="294"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 108.00001,277.00001 V 269"
+       id="path4096-2"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 108,289.00001 v 5"
+       id="path4100-7"
+       inkscape:connector-curvature="0" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-1"
+       width="27.000002"
+       height="12"
+       x="124"
+       y="277.00003"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="133"
+       y="284"
+       id="text4513-5-4-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4511-5-2-2"
+         x="133"
+         y="284"
+         style="font-size:4.23333311px;line-height:1.25">ESC</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 136,277.00001 V 269"
+       id="path4096-3-3"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 136,289.00001 v 5"
+       id="path4100-2-2"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 165.00001,277.00001 v -4 h -49 v 4"
+       id="path4138-2"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 130,273 v 4"
+       id="path4140-1"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="109"
+       y="272"
+       id="text4521-2-6-5-6-8-8-6"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-74-8"
+         x="109"
+         y="272"
+         style="font-size:2.25777793px;line-height:1.25">PWM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="137"
+       y="272"
+       id="text4521-2-6-5-6-8-8-2-5"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-7-1-9-74-7-7"
+         x="137"
+         y="272"
+         style="font-size:2.25777793px;line-height:1.25">PWM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="203"
+       y="282"
+       id="text4557-4-2"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="203"
+         y="282"
+         id="tspan4106-9-9"
+         style="font-size:4.23333311px;line-height:1.25">Voltate conversion</tspan><tspan
+         sodipodi:role="line"
+         x="203"
+         y="287.59625"
+         id="tspan5400"
+         style="font-size:4.23333311px;line-height:1.25">circuit</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-9-1-8-5"
+       width="54.000004"
+       height="12"
+       x="194"
+       y="277"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 221,277 v -8"
+       id="path4104-2-1-7"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="222"
+       y="272"
+       id="text4521-2-6-5-6-8-8-2-7-7"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="222"
+         y="272"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4482-9">7.2 v to 12, 5 and 3.3 v,</tspan><tspan
+         sodipodi:role="line"
+         x="222"
+         y="277.11203"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4805-3">and supply power to peripheral devices.</tspan></text>
+    <path
+       style="fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend-7)"
+       d="m 186.00001,283 h 8"
+       id="path5540"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 145,277 v -8"
+       id="path4104-2-1-7-6"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="146"
+       y="272"
+       id="text4521-2-6-5-6-8-8-2-7-7-5"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="146"
+         y="272"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4805-3-2">Power supply for CPU is given by ESC ( 5V ).</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="200"
+       y="182"
+       id="text4557-8"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="200"
+         y="182"
+         id="tspan4667-6"
+         style="font-size:4.23333311px;line-height:1.25">Battery</tspan><tspan
+         sodipodi:role="line"
+         x="200"
+         y="187.59625"
+         id="tspan4106-0"
+         style="font-size:4.23333311px;line-height:1.25">(7.2/6.6V)</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-9-1-2"
+       width="27.000002"
+       height="12"
+       x="195"
+       y="177"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="164"
+       y="299"
+       id="text4557-4-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="164"
+         y="299"
+         id="tspan4667-0-8"
+         style="font-size:4.23333311px;line-height:1.25">Battery</tspan><tspan
+         sodipodi:role="line"
+         x="164"
+         y="304.59625"
+         id="tspan4106-9-6"
+         style="font-size:4.23333311px;line-height:1.25">(7.2/6.6V)</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-9-1-8-50"
+       width="27.000002"
+       height="12"
+       x="159"
+       y="294.00003"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 171,289 v 5"
+       id="path5809-9"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 174,289 v 5"
+       id="path5811-0"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       x="175"
+       y="292"
+       id="text4521-2-6-5-6-8-8-2-7-0-3"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         x="175"
+         y="292"
+         style="font-size:2.25777793px;line-height:1.25"
+         id="tspan4805-1-8">Pallalel or each battery connects to ESC.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1"
+       x="19"
+       y="131"
+       id="text4521-2-6-4"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
+         sodipodi:role="line"
+         id="tspan4519-1-8-75"
+         x="19"
+         y="131"
+         style="font-size:2.25777793px;line-height:1.25;stroke-width:1">USB</tspan></text>
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:0.28222221;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 200,160 v 17"
+       id="path5407"
+       inkscape:connector-curvature="0" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#007dff;stroke-width:0.28222224;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:1.12888895, 1.12888894999999990;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect6329"
+       width="89"
+       height="39"
+       x="135"
+       y="152" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.2488966;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-5"
+       width="35.000004"
+       height="12"
+       x="230"
+       y="159"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:0ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="236"
+       y="158"
+       id="text6520"><tspan
+         sodipodi:role="line"
+         id="tspan6518"
+         x="236"
+         y="158"
+         style="stroke-width:0.26458332">14 pin conn</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.25439167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 235,146 v 13"
+       id="path6551"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="233"
+       y="164"
+       id="text6674"><tspan
+         sodipodi:role="line"
+         id="tspan6672"
+         x="233"
+         y="164"
+         style="line-height:2ex;stroke-width:0.26458332">Electro hydroic</tspan><tspan
+         sodipodi:role="line"
+         x="233"
+         y="168.23334"
+         style="line-height:2ex;stroke-width:0.26458332"
+         id="tspan6676">control system</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.26608166;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-5-1"
+       width="40.000008"
+       height="12"
+       x="270"
+       y="177"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="272"
+       y="184"
+       id="text6674-7"><tspan
+         sodipodi:role="line"
+         x="272"
+         y="184"
+         style="line-height:2ex;stroke-width:0.26458332"
+         id="tspan6676-8">Self chech monitor</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.2898365px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 235,171 v 6"
+       id="path6836"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:0ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="268"
+       y="172"
+       id="text6520-4"><tspan
+         sodipodi:role="line"
+         id="tspan6518-8"
+         x="268"
+         y="172"
+         style="stroke-width:0.26458332">4 pin conn</tspan></text>
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#007dff;stroke-width:0.27580729;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:1.10322903, 1.10322903;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect6329-3"
+       width="85"
+       height="39"
+       x="227"
+       y="152" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot7074"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26458333,2.0000514,85.27518)"><flowRegion
+         id="flowRegion7076"><rect
+           id="rect7078"
+           width="68.031311"
+           height="51.873341"
+           x="771.02362"
+           y="257.00787" /></flowRegion><flowPara
+         id="flowPara7080">Small</flowPara><flowPara
+         id="flowPara7082">weeding</flowPara><flowPara
+         id="flowPara7924">robot</flowPara></flowRoot>    <flowRoot
+       xml:space="preserve"
+       id="flowRoot7074-3"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26458333,88.000051,85.27518)"><flowRegion
+         id="flowRegion7076-0"><rect
+           id="rect7078-0"
+           width="94.488205"
+           height="37.79528"
+           x="771.02362"
+           y="257.00787" /></flowRegion><flowPara
+         id="flowPara7082-6">RoboCUT</flowPara></flowRoot>    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.21119575;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-5-7"
+       width="35.000008"
+       height="12"
+       x="230"
+       y="177"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot7074-3-2"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26458333,152.00005,55.27518)"><flowRegion
+         id="flowRegion7076-0-31"><rect
+           id="rect7078-0-7"
+           width="94.488014"
+           height="51.873341"
+           x="771.02362"
+           y="257.00787" /></flowRegion><flowPara
+         id="flowPara8023">Simple</flowPara><flowPara
+         id="flowPara8027">wired controller</flowPara><flowPara
+         id="flowPara8029" /></flowRoot>    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.28222221;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-0-0-8-5"
+       width="24.000008"
+       height="32"
+       x="353"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot7074-3-3"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26458333,28.000051,112.27518)"><flowRegion
+         id="flowRegion7076-0-4"><rect
+           id="rect7078-0-6"
+           width="136.06281"
+           height="17.857592"
+           x="771.02362"
+           y="257.00787" /></flowRegion><flowPara
+         id="flowPara7082-6-7">Hydroic system</flowPara></flowRoot>    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 265,165 h 2.00001 v 19 h 2.99998"
+       id="path8688"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.265;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none;marker-end:url(#Arrow2Lend)"
+       d="m 365.00001,146 v 3 H 260 v 10"
+       id="path8751"
+       inkscape:connector-curvature="0" />
+  </g>
+</svg>
