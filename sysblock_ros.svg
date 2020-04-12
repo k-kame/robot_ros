@@ -179,9 +179,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="2.0000001"
-     inkscape:cx="334.76557"
-     inkscape:cy="337.41668"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="262.00592"
+     inkscape:cy="468.3949"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -223,7 +223,7 @@
      id="layer1"
      transform="translate(0,-87)">
     <rect
-       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       style="fill:none;stroke:#000000;stroke-width:0.35277779;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect4487"
        width="26"
        height="12"
@@ -364,19 +364,19 @@
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
        x="99"
-       y="182"
+       y="160"
        id="text4557"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
        inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
          sodipodi:role="line"
          x="99"
-         y="182"
+         y="160"
          id="tspan4667"
          style="font-size:4.23333311px;line-height:1.25">Battery</tspan><tspan
          sodipodi:role="line"
          x="99"
-         y="187.59625"
+         y="165.59625"
          id="tspan4106"
          style="font-size:4.23333311px;line-height:1.25">(12V)</tspan></text>
     <text
@@ -484,7 +484,7 @@
        width="27.000002"
        height="12"
        x="95"
-       y="177"
+       y="155"
        ry="1"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -657,8 +657,8 @@
        inkscape:connector-curvature="0"
        transform="matrix(0.28222223,0,0,0.28222223,0,86.999999)" />
     <path
-       style="fill:none;stroke:#ff0000;stroke-width:0.28222222;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
-       d="M 108,177 V 146"
+       style="fill:none;stroke:#ff0000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 108,155 v -9"
        id="path4104"
        inkscape:connector-curvature="0" />
     <text
@@ -801,22 +801,12 @@
          x="109"
          y="149"
          style="font-size:2.25777793px;line-height:1.25"
-         id="tspan4482">OpenCR converges voltage</tspan><tspan
+         id="tspan6327">OpenCR converges voltage</tspan><tspan
          sodipodi:role="line"
          x="109"
          y="154.11201"
          style="font-size:2.25777793px;line-height:1.25"
-         id="tspan6325">from 12 v to 5 and 3.3 v,</tspan><tspan
-         sodipodi:role="line"
-         x="109"
-         y="159.22403"
-         style="font-size:2.25777793px;line-height:1.25"
-         id="tspan4805">and supply power</tspan><tspan
-         sodipodi:role="line"
-         x="109"
-         y="164.33604"
-         style="font-size:2.25777793px;line-height:1.25"
-         id="tspan6327"> to peripheral devices.</tspan></text>
+         id="tspan6116"> from 12 v to 5 and 3.3 v</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
@@ -869,12 +859,12 @@
          y="131"
          style="font-size:2.25777793px;line-height:1.25;stroke-width:1">USB</tspan></text>
     <rect
-       style="fill:none;stroke:#000000;stroke-width:0.2488966;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4487-4-6-2-1-0-1-5"
        width="35.000004"
        height="12"
-       x="178"
-       y="159"
+       x="-124.08958"
+       y="134.16537"
        ry="1"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -882,42 +872,37 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:0ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="184"
-       y="158"
+       x="-82"
+       y="139"
        id="text6520"><tspan
          sodipodi:role="line"
          id="tspan6518"
-         x="184"
-         y="158"
+         x="-82"
+         y="139"
          style="stroke-width:0.26458332">14 pin conn</tspan></text>
-    <path
-       style="fill:none;stroke:#000000;stroke-width:0.25439167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 183,146 v 13"
-       id="path6551"
-       inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="181"
-       y="164"
+       x="-121.08958"
+       y="139.16537"
        id="text6674"><tspan
          sodipodi:role="line"
          id="tspan6672"
-         x="181"
-         y="164"
+         x="-121.08958"
+         y="139.16537"
          style="line-height:2ex;stroke-width:0.26458332">Electro hydroic</tspan><tspan
          sodipodi:role="line"
-         x="181"
-         y="168.23334"
+         x="-121.08958"
+         y="143.39871"
          style="line-height:2ex;stroke-width:0.26458332"
          id="tspan6676">control system</tspan></text>
     <rect
-       style="fill:none;stroke:#000000;stroke-width:0.26608166;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4487-4-6-2-1-0-1-5-1"
-       width="40.000008"
+       width="35"
        height="12"
-       x="218"
-       y="177"
+       x="-124.08958"
+       y="154.16537"
        ry="1"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -925,42 +910,36 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="220"
-       y="184"
+       x="-121.08958"
+       y="159.16537"
        id="text6674-7"><tspan
          sodipodi:role="line"
-         x="220"
-         y="184"
+         x="-121.08958"
+         y="159.16537"
          style="line-height:2ex;stroke-width:0.26458332"
-         id="tspan6676-8">Self chech monitor</tspan></text>
+         id="tspan6676-8">Self chech</tspan><tspan
+         sodipodi:role="line"
+         x="-121.08958"
+         y="163.39871"
+         style="line-height:2ex;stroke-width:0.26458332"
+         id="tspan5087">monitor</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:0.2898365px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 183,171 v 6"
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m -119.08958,146.16537 v 8"
        id="path6836"
        inkscape:connector-curvature="0" />
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:0ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="216"
-       y="172"
-       id="text6520-4"><tspan
-         sodipodi:role="line"
-         id="tspan6518-8"
-         x="216"
-         y="172"
-         style="stroke-width:0.26458332">4 pin conn</tspan></text>
     <rect
-       style="fill:none;fill-opacity:1;stroke:#007dff;stroke-width:0.27580729;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:1.10322903, 1.10322903;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#007dff;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:1.41111111,1.41111111;stroke-dashoffset:0;stroke-opacity:1"
        id="rect6329-3"
-       width="85"
-       height="39"
-       x="175"
-       y="152" />
+       width="166.08957"
+       height="74.000008"
+       x="-168.08957"
+       y="93" />
     <flowRoot
        xml:space="preserve"
        id="flowRoot7074-3"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,36.000051,85.27518)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-180.99995,32.27518)"><flowRegion
          id="flowRegion7076-0"><rect
            id="rect7078-0"
            width="94.488205"
@@ -968,12 +947,12 @@
            x="771.02362"
            y="257.00787" /></flowRegion><flowPara
          id="flowPara7082-6">RoboCUT</flowPara></flowRoot>    <rect
-       style="fill:none;stroke:#000000;stroke-width:0.21119575;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4487-4-6-2-1-0-1-5-7"
        width="35.000008"
        height="12"
-       x="178"
-       y="177"
+       x="-167.08958"
+       y="134.16537"
        ry="1"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -982,48 +961,26 @@
        xml:space="preserve"
        id="flowRoot7074-3-2"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,64.000051,55.27518)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-282.08953,27.440555)"><flowRegion
          id="flowRegion7076-0-31"><rect
            id="rect7078-0-7"
-           width="94.488014"
-           height="51.873341"
+           width="128.50375"
+           height="36.75523"
            x="771.02362"
            y="257.00787" /></flowRegion><flowPara
-         id="flowPara8023">Simple</flowPara><flowPara
-         id="flowPara8027">wired controller</flowPara><flowPara
-         id="flowPara8029" /></flowRoot>    <rect
-       style="fill:none;stroke:#000000;stroke-width:0.28222221;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       id="rect4487-0-0-8-5"
-       width="24.000008"
-       height="32"
-       x="265"
-       y="114"
-       ry="1"
-       inkscape:export-xdpi="80"
-       inkscape:export-ydpi="80"
-       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
-    <flowRoot
+         id="flowPara8027">Simple wired controller</flowPara><flowPara
+         id="flowPara8029" /></flowRoot>    <flowRoot
        xml:space="preserve"
        id="flowRoot7074-3-3"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,-23.999949,112.27518)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-369.08954,69.440555)"><flowRegion
          id="flowRegion7076-0-4"><rect
            id="rect7078-0-6"
            width="136.06281"
            height="17.857592"
            x="771.02362"
            y="257.00787" /></flowRegion><flowPara
-         id="flowPara7082-6-7">Hydroic system</flowPara></flowRoot>    <path
-       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 213,165 h 2.00001 v 19 h 2.99998"
-       id="path8688"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:0.28222222;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Lend)"
-       d="m 277,146 v 3 h -67 v 10"
-       id="path8751"
-       inkscape:connector-curvature="0" />
-    <text
+         id="flowPara7082-6-7">Hydroic system</flowPara></flowRoot>    <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:1.25;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="3"
@@ -1044,16 +1001,16 @@
            height="321.25986"
            x="264.56693"
            y="566.92914" /></flowRegion><flowPara
-         id="flowPara5617"></flowPara></flowRoot>    <path
+         id="flowPara5617" /></flowRoot>    <path
        style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 5,197 H 290"
+       d="M 5,172 H 290"
        id="path5692"
        inkscape:connector-curvature="0" />
     <flowRoot
        xml:space="preserve"
        id="flowRoot5711"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1.25;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,-1.0002115,86.746116)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-1.0002115,61.74612)"><flowRegion
          id="flowRegion5713"><rect
            id="rect5715"
            width="491.33859"
@@ -1064,7 +1021,7 @@
        xml:space="preserve"
        id="flowRoot7074-3-2-5"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,-166.99995,148.27518)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-166.99995,123.27518)"><flowRegion
          id="flowRegion7076-0-31-7"><rect
            id="rect7078-0-7-5"
            width="94.488014"
@@ -1074,23 +1031,23 @@
          id="flowPara8023-3">Simple</flowPara><flowPara
          id="flowPara8027-5">wired controller</flowPara><flowPara
          id="flowPara8029-3" /></flowRoot>    <rect
-       style="fill:none;stroke:#000000;stroke-width:0.28222222;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;stroke:#000000;stroke-width:0.28222221;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4487-0-0-8-5-8"
        width="24.00001"
        height="30.000004"
        x="33.999989"
-       y="207"
+       y="182"
        ry="0.9375"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
        inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
     <rect
-       style="fill:none;stroke:#000000;stroke-width:0.28222222;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;stroke:#000000;stroke-width:0.28222221;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4487-0-0-8-5-8-6"
        width="24.000011"
        height="30.000004"
        x="4.9999886"
-       y="242"
+       y="217"
        ry="0.9375"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1099,7 +1056,7 @@
        xml:space="preserve"
        id="flowRoot7074-3-2-5-0"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,-196.99995,182.27518)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-196.99995,157.27518)"><flowRegion
          id="flowRegion7076-0-31-7-0"><rect
            id="rect7078-0-7-5-3"
            width="94.488014"
@@ -1110,12 +1067,12 @@
          id="flowPara5897">Transmit-</flowPara><flowPara
          id="flowPara5950">ter</flowPara><flowPara
          id="flowPara8029-3-9" /></flowRoot>    <rect
-       style="fill:none;stroke:#000000;stroke-width:0.28222222;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;stroke:#000000;stroke-width:0.28222221;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4487-0-0-8-5-8-6-1"
        width="24.000011"
        height="30.000004"
        x="34"
-       y="242"
+       y="217"
        ry="0.9375"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1124,7 +1081,7 @@
        xml:space="preserve"
        id="flowRoot7074-3-2-5-0-6"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,-167.99994,182.27517)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-167.99994,157.27517)"><flowRegion
          id="flowRegion7076-0-31-7-0-9"><rect
            id="rect7078-0-7-5-3-7"
            width="94.488014"
@@ -1136,54 +1093,54 @@
          id="flowPara5950-0">ter</flowPara><flowPara
          id="flowPara8029-3-9-4" /></flowRoot>    <path
        style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 29,257 1.999998,-2 1.000001,4 L 34,257"
+       d="m 29,232 1.999998,-2 1.000001,4 L 34,232"
        id="path6034"
        inkscape:connector-curvature="0" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="M 58,222 64.999999,240 58,257"
+       d="M 58,197 64.999999,215 58,232"
        id="path6140"
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:0ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="62"
-       y="225"
+       y="200"
        id="text6520-3"><tspan
          sodipodi:role="line"
          id="tspan6518-86"
          x="62"
-         y="225"
+         y="200"
          style="stroke-width:0.26458332">14 pin conn</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:0.28222222;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
-       d="M 65.999999,240 H 149"
+       style="fill:none;stroke:#000000;stroke-width:0.28222221;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="M 65.999999,215 H 149"
        id="path6169"
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="153"
-       y="237"
+       y="212"
        id="text6674-4"><tspan
          sodipodi:role="line"
          id="tspan6672-9"
          x="153"
-         y="237"
+         y="212"
          style="line-height:2ex;stroke-width:0.26458332">Electro</tspan><tspan
          sodipodi:role="line"
          x="153"
-         y="241.23334"
+         y="216.23334"
          style="line-height:2ex;stroke-width:0.26458332"
          id="tspan6216"> hydroic</tspan><tspan
          sodipodi:role="line"
          x="153"
-         y="245.46666"
+         y="220.46667"
          style="line-height:2ex;stroke-width:0.26458332"
          id="tspan6676-4"> control</tspan><tspan
          sodipodi:role="line"
          x="153"
-         y="249.7"
+         y="224.70001"
          style="line-height:2ex;stroke-width:0.26458332"
          id="tspan6218"> system</tspan></text>
     <rect
@@ -1192,7 +1149,7 @@
        width="24.000011"
        height="30.000004"
        x="149"
-       y="227"
+       y="202"
        ry="0.9375"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1203,7 +1160,7 @@
        width="58"
        height="12"
        x="76"
-       y="247"
+       y="222"
        ry="1"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1212,26 +1169,26 @@
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1"
        x="80"
-       y="254"
+       y="229"
        id="text4503-7-7"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
        inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png"><tspan
          sodipodi:role="line"
          x="80"
-         y="254"
+         y="229"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52777767px;line-height:1.25;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:1"
          id="tspan4505-4-0">CPU: JETSON TX2/RasberryPi</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 105,240 v 7"
+       d="m 105,215 v 7"
        id="path6353"
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1"
        x="83"
-       y="272"
+       y="247"
        id="text4529-5"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1239,11 +1196,11 @@
          sodipodi:role="line"
          id="tspan4527-2"
          x="83"
-         y="272"
+         y="247"
          style="font-size:4.23333311px;line-height:1.25;stroke-width:1">GNSS</tspan><tspan
          sodipodi:role="line"
          x="83"
-         y="277.59625"
+         y="252.59625"
          id="tspan4571-1"
          style="font-size:4.23333311px;line-height:1.25;stroke-width:1">(USB)</tspan></text>
     <rect
@@ -1252,21 +1209,21 @@
        width="26.000002"
        height="12"
        x="76"
-       y="267"
+       y="242"
        ry="1"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
        inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 89,259 v 8"
+       d="m 89,234 v 8"
        id="path3876-8-2-7"
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1"
        x="90"
-       y="264"
+       y="239"
        id="text4521-2-6-5-3"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1274,13 +1231,13 @@
          sodipodi:role="line"
          id="tspan4519-1-8-7-9"
          x="90"
-         y="264"
+         y="239"
          style="font-size:2.25777793px;line-height:1.25;stroke-width:1">USB</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1"
        x="112"
-       y="275"
+       y="250"
        id="text4575-0"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1288,7 +1245,7 @@
          sodipodi:role="line"
          id="tspan4573-7"
          x="112"
-         y="275"
+         y="250"
          style="font-size:4.23333311px;line-height:1.25;stroke-width:1">IMU x N</tspan></text>
     <rect
        style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
@@ -1296,21 +1253,21 @@
        width="26.000004"
        height="12"
        x="107"
-       y="267"
+       y="242"
        ry="1"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
        inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.28222224px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 120,259 v 8"
+       d="m 120,234 v 8"
        id="path3876-8-2-7-5"
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:0%;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1"
        x="121"
-       y="264"
+       y="239"
        id="text4521-2-6-5-3-8"
        inkscape:export-xdpi="80"
        inkscape:export-ydpi="80"
@@ -1318,13 +1275,13 @@
          sodipodi:role="line"
          id="tspan4519-1-8-7-9-4"
          x="121"
-         y="264"
+         y="239"
          style="font-size:2.25777793px;line-height:1.25;stroke-width:1">USB</tspan></text>
     <flowRoot
        xml:space="preserve"
        id="flowRoot6698"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1.25;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458333,0,0,0.26458333,-31.000186,87.745893)"><flowRegion
+       transform="matrix(0.26458333,0,0,0.26458333,-31.000186,62.74589)"><flowRegion
          id="flowRegion6700"><rect
            id="rect6702"
            width="215.43378"
@@ -1332,5 +1289,136 @@
            x="404.40945"
            y="729.44879" /></flowRegion><flowPara
          id="flowPara6704">( for system identificaiton)</flowPara><flowPara
-         id="flowPara6706" /></flowRoot>  </g>
+         id="flowPara6706" /></flowRoot>    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-5-77"
+       width="35.000004"
+       height="12"
+       x="-81.089577"
+       y="94.165375"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot5018"
+       style="fill:black;fill-opacity:1;stroke:none;font-family:'Yu Gothic';font-style:normal;font-weight:normal;font-size:10.66666667px;line-height:1.25;letter-spacing:0px;word-spacing:0px;text-anchor:start;text-align:start;-inkscape-font-specification:'Yu Gothic, Normal';font-stretch:normal;font-variant:normal;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal"><flowRegion
+         id="flowRegion5020"><rect
+           id="rect5022"
+           width="41.574802"
+           height="11.338583"
+           x="-71.81102"
+           y="162.51968" /></flowRegion><flowPara
+         id="flowPara5024"></flowPara></flowRoot>    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333311px;line-height:0ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="-117.08958"
+       y="153.16537"
+       id="text6520-42"><tspan
+         sodipodi:role="line"
+         id="tspan6518-9"
+         x="-117.08958"
+         y="153.16537"
+         style="stroke-width:0.26458332">4 pin conn</tspan></text>
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot7074-3-2-7"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26458333,-282.08953,49.440555)"><flowRegion
+         id="flowRegion7076-0-31-9"><rect
+           id="rect7078-0-7-9"
+           width="128.50375"
+           height="36.75523"
+           x="771.02362"
+           y="257.00787" /></flowRegion><flowPara
+         id="flowPara8027-3">Control Box</flowPara><flowPara
+         id="flowPara8029-32" /></flowRoot>    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-5-77-5"
+       width="35.000004"
+       height="12"
+       x="-81.089577"
+       y="114.16537"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot7074-3-2-7-3"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26458333,-238.99995,47.27518)"><flowRegion
+         id="flowRegion7076-0-31-9-6"><rect
+           id="rect7078-0-7-9-7"
+           width="128.50375"
+           height="36.75523"
+           x="771.02362"
+           y="257.00787" /></flowRegion><flowPara
+         id="flowPara8027-3-7">Wireless controller</flowPara><flowPara
+         id="flowPara8029-32-3" /></flowRoot>    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-5-77-5-0"
+       width="35.000004"
+       height="12"
+       x="-38"
+       y="114"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot7074-3-2-7-3-9"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:2ex;font-family:'Yu Gothic';-inkscape-font-specification:'Yu Gothic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.26458333,0,0,0.26458333,-238.99995,30.27518)"><flowRegion
+         id="flowRegion7076-0-31-9-6-4"><rect
+           id="rect7078-0-7-9-7-2"
+           width="128.50375"
+           height="36.75523"
+           x="771.02362"
+           y="257.00787" /></flowRegion><flowPara
+         id="flowPara8027-3-7-8">Battery charger</flowPara><flowPara
+         id="flowPara8029-32-3-9" /></flowRoot>    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4487-4-6-2-1-0-1-5-77-5-0-3"
+       width="35.000004"
+       height="12"
+       x="-38"
+       y="95"
+       ry="1"
+       inkscape:export-xdpi="80"
+       inkscape:export-ydpi="80"
+       inkscape:export-filename="C:\Users\k_kame\Desktop\controlsystem.png" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m -46,122 h 8"
+       id="path5871"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m -46,118 h 4 v -16 h 4"
+       id="path5882"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m -132,140 h 8"
+       id="path5893"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m -88.999998,140 h 4 v -40 h 4"
+       id="path5904"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m -80.999998,120 h -4"
+       id="path5915"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35277778;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M -84.999998,140 H 5"
+       id="path5926"
+       inkscape:connector-curvature="0" />
+  </g>
 </svg>
